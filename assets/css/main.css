@@ -27,6 +27,12 @@ body {
   background: var(--bg);
 }
 
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
 a {
   color: var(--accent);
   text-decoration: none;
@@ -56,8 +62,9 @@ a:focus-visible {
 }
 
 .hero-image {
-  width: clamp(92px, 12vw, 132px);
-  height: clamp(92px, 12vw, 132px);
+  width: 104px;
+  height: 104px;
+  max-width: 104px;
   object-fit: cover;
   border-radius: 999px;
   border: 3px solid rgba(226, 232, 240, 0.55);
