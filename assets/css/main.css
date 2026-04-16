@@ -55,6 +55,15 @@ a:focus-visible {
   color: #fff;
 }
 
+.hero-image {
+  width: clamp(92px, 12vw, 132px);
+  height: clamp(92px, 12vw, 132px);
+  object-fit: cover;
+  border-radius: 999px;
+  border: 3px solid rgba(226, 232, 240, 0.55);
+  margin-bottom: 0.9rem;
+}
+
 .eyebrow {
   margin: 0 0 0.5rem;
   font-size: 0.85rem;
@@ -132,6 +141,16 @@ ol {
   border: 1px solid var(--border);
   border-radius: 0.75rem;
   padding: 1rem;
+}
+
+.team-photo {
+  width: 100%;
+  max-width: 240px;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 0.65rem;
+  margin: 0 0 0.75rem;
+  border: 1px solid var(--border);
 }
 
 details {
